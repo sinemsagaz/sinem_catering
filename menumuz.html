@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menümüz | Sinem Catering</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="menu-sayfa">
+
+<header>
+    <h1>SİNEM CATERİNG</h1>
+
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="hizmetlerimiz.html">Hizmetlerimiz</a>
+        <a href="menumuz.html">Menümüz</a>
+        <a href="iletisim.html">İletişim</a>
+    </nav>
+</header>
+<section class="organizasyon-secim">
+
+<div class="organizasyon-kartlari">
+
+    <!-- DÜĞÜN -->
+    <div class="organizasyon-bolumu" id="bolum-dugun">
+
+        <div class="organizasyon-ust">
+            <img src="fotoğraflar/dugun.jpg" alt="Düğün organizasyonu">
+
+            <div class="organizasyon-bilgi">
+                <h3>Düğün ve Davet</h3>
+                <p>En özel günlerinize özel menüler.</p>
+                <button onclick="kendiMenuOlustur('dugun')">
+                    Kendi Menümü Oluştur
+                </button>
+            </div>
+        </div>
+
+        <div id="hazir-dugun" class="hazir-menuler"></div>
+
+    </div>
+
+
+    <!-- KURUMSAL -->
+    <div class="organizasyon-bolumu" id="bolum-kurumsal">
+
+        <div class="organizasyon-ust">
+            <img src="fotoğraflar/kurumsal.webp" alt="Kurumsal organizasyon">
+
+            <div class="organizasyon-bilgi">
+                <h3>Kurumsal Yemek</h3>
+                <p>Toplantı ve şirket organizasyonları.</p>
+                <button onclick="kendiMenuOlustur('kurumsal')">
+                    Kendi Menümü Oluştur
+                </button>
+            </div>
+        </div>
+
+        <div id="hazir-kurumsal" class="hazir-menuler"></div>
+
+    </div>
+
+
+    <!-- ÖZEL GÜNLER -->
+    <div class="organizasyon-bolumu" id="bolum-ozel">
+
+        <div class="organizasyon-ust">
+            <img src="fotoğraflar/ozel.webp" alt="Özel gün organizasyonu">
+
+            <div class="organizasyon-bilgi">
+                <h3>Özel Günler</h3>
+                <p>Nişan, doğum günü ve kutlamalar.</p>
+                <button onclick="kendiMenuOlustur('ozel')">
+                    Kendi Menümü Oluştur
+                </button>
+            </div>
+        </div>
+
+        <div id="hazir-ozel" class="hazir-menuler"></div>
+
+    </div>
+
+</div>
+  
+
+    
+
+</section>
+<section id="menu-olustur" class="menu-olustur" style="display:none;">
+
+    <h2 id="secili-menu-baslik"></h2>
+
+    <p class="menu-aciklama">
+        Menünüzde bulunmasını istediğiniz ürünleri seçebilirsiniz.
+    </p>
+
+    <div id="menu-ozellestir" style="display:none;">
+
+        <h2>Menünüzü Özelleştirin</h2>
+
+        <div id="menu-urunler"></div>
+
+        <div class="kisi-alani">
+            <label for="kisiSayisi">Kaç kişilik menü istiyorsunuz?</label>
+            <input type="number" id="kisiSayisi" min="1" placeholder="Kişi sayısı">
+        </div>
+
+        <h3>Seçtiğiniz Ürünler</h3>
+
+        <div id="secilen-urunler"></div>
+
+        <button onclick="menuGonder()">
+            WhatsApp Üzerinden Teklif Al
+        </button>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <p>© 2026 Sinem Catering | Tüm Hakları Saklıdır.</p>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>
